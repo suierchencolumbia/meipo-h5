@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>煤婆 · 鄂尔多斯煤炭交易助手</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><div style="padding:10px 4%;background:#0d4243;color:white;font-size:14px"><a href="/" style="color:white;margin-right:22px">返回找煤</a>12 月 16 日历史演练 · 不提交真实交易</div>
+<header><div class="wrap bar">
+<button class="brand" onclick="go(0)" aria-label="煤婆首页"><svg width="37" height="38" viewBox="0 0 40 40"><path fill="#163e40" d="M1 29 15 6h11l-9 15h8l-5 8Z"/><path fill="#00a582" d="M28 8 40 29H23l4-8h3l-5-8Z"/><path d="M2 32H39L35 36H7Z" fill="#027960"/></svg>煤婆</button>
+<nav id="nav"></nav>
+<div class="tools"><button class="lite" id="datasrc" onclick="dataInfo()"></button><button class="primary" onclick="post()" id="publish">＋ 发布供需</button></div>
+</div></header>
+<main id="page" class="wrap"></main>
+<dialog id="modal"><section id="sheet"></section></dialog>
+<div id="snack" role="status"></div>
+<script src="market.js"></script><script src="logic.js"></script><script src="ui.js"></script>
+</body></html>
